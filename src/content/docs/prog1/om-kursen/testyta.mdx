@@ -1,0 +1,46 @@
+---
+title: Testyta
+description: Min egna testyta för Starlight och Astro
+---
+
+import Box from "~/components/Box.astro";
+import Spoiler from "~/components/Spoiler.astro";
+import Hint from "~/components/Hint.astro";
+import Checklist from "~/components/Checklist.astro";
+
+<Box>
+
+## This is in a box
+
+Box box box
+
+{frontmatter.description}
+
+</Box>
+
+This is a <Spoiler>spoiler.</Spoiler>
+
+<Hint title = "Detta är en hint">
+
+## Hint goes here
+
+Wonder how this works.
+
+</Hint>
+
+Jaha hur var det här då?
+
+<Box icon="check-list">
+
+## Checklist
+
+Checklista
+
+<Checklist>
+
+-   [ ] I can add CSS styles to an individual page using an Astro `<style>` tag.
+-   [ ] I can use variables to style elements on the page.
+
+</Checklist>
+
+</Box>

@@ -1,0 +1,43 @@
+/* Dark mode colors. */
+:root {
+	--sl-color-accent-low: #251c43;
+	--sl-color-accent: #7043d9;
+	--sl-color-accent-high: #c8c1f5;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #eceef2;
+	--sl-color-gray-2: #c0c2c7;
+	--sl-color-gray-3: #888b96;
+	--sl-color-gray-4: #545861;
+	--sl-color-gray-5: #353841;
+	--sl-color-gray-6: #24272f;
+	--sl-color-black: #17181c;
+}
+/* Light mode colors. */
+:root[data-theme="light"] {
+	--sl-color-accent-low: #d6d1f9;
+	--sl-color-accent: #7145dc;
+	--sl-color-accent-high: #342464;
+	--sl-color-white: #17181c;
+	--sl-color-gray-1: #24272f;
+	--sl-color-gray-2: #353841;
+	--sl-color-gray-3: #545861;
+	--sl-color-gray-4: #888b96;
+	--sl-color-gray-5: #c0c2c7;
+	--sl-color-gray-6: #eceef2;
+	--sl-color-gray-7: #f5f6f8;
+	--sl-color-black: #ffffff;
+}
+
+.starlight-aside {
+	border-radius: 0 8px 8px 0;
+}
+
+.starlight-aside--note {
+	--sl-color-asides-text-accent: var(--sl-color-gray-1);
+	--sl-color-asides-border: var(--sl-color-gray-5);
+	background-color: var(--sl-color-gray-6);
+}
+
+.card {
+	border-radius: 10px;
+}

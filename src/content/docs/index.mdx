@@ -1,0 +1,60 @@
+---
+title: Tektal
+description: IT-kurserna på Gutegymnasiet
+template: splash
+hero:
+    tagline: IT-kurserna på Gutegymnasiet
+    image:
+        file: ../../assets/hero.svg
+    actions:
+        - text: Programmering 1
+          link: /prog1/
+          icon: right-arrow
+          class: prog1
+        - text: Programmering 2
+          link: /prog2/
+          icon: right-arrow
+        - text: Webbutveckling 1
+          link: /prog1/
+          icon: right-arrow
+        - text: Webbutveckling 2
+          link: /prog1/
+          icon: right-arrow
+        - text: Digitalt Skapande
+          link: /prog1/
+          icon: right-arrow
+        - text: Informationsteknik
+          link: /prog1/
+          icon: right-arrow
+---
+
+import { Card, CardGrid, LinkCard } from "@astrojs/starlight/components";
+
+## Kurser
+
+<CardGrid>
+	<Card title="Programmering 1" icon="pencil">
+		<LinkCard title="Till kursen" href="/prog1/" />
+		[Bedömning](/prog1/bedömning)
+	</Card>
+	<Card title="Programmering 2" icon="pencil">
+		<LinkCard title="Till kursen" href="/prog1/" />
+		[Bedömning](/prog1/bedömning)
+	</Card>
+	<Card title="Webbutveckling 1" icon="pencil">
+		<LinkCard title="Till kursen" href="/prog1/" />
+		[Bedömning](/prog1/bedömning)
+	</Card>
+	<Card title="Webbutveckling 2" icon="pencil">
+		<LinkCard title="Till kursen" href="/prog1/" />
+		[Bedömning](/prog1/bedömning)
+	</Card>
+	<Card title="Digitalt Skapande" icon="pencil">
+		<LinkCard title="Till kursen" href="/prog1/" />
+		[Bedömning](/prog1/bedömning)
+	</Card>
+	<Card title="Informationsteknik" icon="pencil">
+		<LinkCard title="Till kursen" href="/prog1/" />
+		[Bedömning](/prog1/bedömning)
+	</Card>
+</CardGrid>

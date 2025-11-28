@@ -1,0 +1,27 @@
+{
+  "name": "former-filament",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.5",
+    "@astrojs/react": "^4.4.2",
+    "@astrojs/starlight": "^0.36.2",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "astro": "^5.15.8",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "sharp": "^0.32.5",
+    "starlight-image-zoom": "^0.13.2",
+    "starlight-sidebar-topics": "^0.6.2",
+    "starlight-sidebar-topics-dropdown": "^0.5.2",
+    "typescript": "^5.3.3"
+  }
+}
